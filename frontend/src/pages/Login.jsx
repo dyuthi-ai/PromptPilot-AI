@@ -144,7 +144,7 @@ onChange={(e)=>setEmail(e.target.value)}
 <div className="auth-links">
 
   <span
-    onClick={() => window.location.href="/change-password"
+    onClick={() => window.location.href = "/forgot-password"}
   >
     Forgot Password?
   </span>
