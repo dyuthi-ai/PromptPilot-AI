@@ -4,17 +4,18 @@ import { motion } from "framer-motion";
 import "./Login.css";
 import toast from "react-hot-toast";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
+import { useNavigate } from "react-router-dom";
 function Login(){
 
 const [email,setEmail]=useState("");
 const [password,setPassword]=useState("");
 const [showPassword, setShowPassword] = useState(false);
-
+const navigate = useNavigate();
 const handleLogin = async()=>{
 
 try{
 const response = await axios.post(
-"https://prompt-pilot-ai-backend.onrender.com",
+"https://prompt-pilot-ai-backend.onrender.com/login",
 {
 email,
 password
@@ -144,7 +145,7 @@ onChange={(e)=>setEmail(e.target.value)}
 <div className="auth-links">
 
   <span
-    onClick={() => window.location.href = "/forgot-password"}
+    onClick={() => navigate("/forgot-password")}
   >
     Forgot Password?
   </span>
@@ -159,9 +160,7 @@ onChange={(e)=>setEmail(e.target.value)}
 
 <button 
 className="signup"
-onClick={()=>{
-window.location.href="/signup"
-}}
+onClick={() => navigate("/signup")}
 >
 Create Account
 </button>
