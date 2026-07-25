@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Environment
+.env
+.env.local
+
+# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Database
+backend/*.db
+backend/*.sqlite3
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+# Build
+dist/
+build/
