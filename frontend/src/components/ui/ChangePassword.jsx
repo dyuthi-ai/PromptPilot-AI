@@ -31,7 +31,7 @@ function ChangePassword() {
   try {
 
     const response = await axios.post(
-      "http://127.0.0.1:5000/change-password",
+      "https://prompt-pilot-ai-backend.onrender.com",
       {
         email,
         currentPassword,
