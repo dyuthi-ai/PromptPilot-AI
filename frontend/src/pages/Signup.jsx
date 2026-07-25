@@ -10,32 +10,22 @@ const [email,setEmail]=useState("");
 const [password,setPassword]=useState("");
 const [showPassword, setShowPassword] = useState(false);
 
-const handleSignup = async()=>{
+const handleSignup = async () => {
+  try {
+    const response = await axios.post(
+      "https://prompt-pilot-ai-backend.onrender.com/signup",
+      {
+        email: email,
+        password: password
+      }
+    );
 
-try{
+    toast.success(response.data.message);
+    window.location.href = "/";
 
-const response = await axios.post(
-"https://prompt-pilot-ai-backend.onrender.com/signup",
-{
-  email,
-  password
-}
-);
-);
-
-
-toast.success(response.data.message);
-
-window.location.href="/";
-
-
-}
-catch(error){
-
-toast.error("Signup Failed");
-
-}
-
+  } catch (error) {
+    toast.error("Signup Failed");
+  }
 };
 
 
