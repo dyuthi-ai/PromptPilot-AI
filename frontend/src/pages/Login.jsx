@@ -30,7 +30,7 @@ localStorage.setItem(
 response.data.user
 );
 
-window.location.href="/dashboard";
+navigate("/dashboard");
 
 }
 
