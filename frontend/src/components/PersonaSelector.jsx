@@ -1,4 +1,4 @@
-import personas from "../data/personas.js";
+import personas from "./data/personas.js";
 function PersonaSelector({ selected, setSelected }) {
   return (
     <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mb-6">
