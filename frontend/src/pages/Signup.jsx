@@ -15,11 +15,12 @@ const handleSignup = async()=>{
 try{
 
 const response = await axios.post(
-"https://prompt-pilot-ai-backend.onrender.com",
+"https://prompt-pilot-ai-backend.onrender.com/signup",
 {
-email,
-password
+  email,
+  password
 }
+);
 );
 
 
